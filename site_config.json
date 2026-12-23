@@ -1,0 +1,14 @@
+{
+  "repo": "bhagwatisergical-seo-blogs",
+  "cron": "21 2 * * *",
+  "brand": "Bhagwati Surgical",
+  "subtitle": "Surgical Instruments, Hospital Furniture & Equipment Rental in Nepal",
+  "site_url": "https://www.bhagwatisergical.com/",
+  "sitemap_url": "https://www.bhagwatisergical.com/sitemap-sergical.xml",
+  "url_filter": "",
+  "niche_type": "surgical",
+  "location": "Kathmandu, Nepal",
+  "delivery_note": "Fast B2B hospital/clinic supply and home medical equipment rental delivery across Kathmandu Valley and Nepal.",
+  "disclaimer": "Always verify clinical specifications with a qualified healthcare professional or biomedical engineer.",
+  "count_per_day": 5
+}
