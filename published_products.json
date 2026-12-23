@@ -4,7 +4,12 @@
     "https://www.bhagwatisergical.com/online-medical-store-kathmandu",
     "https://www.bhagwatisergical.com/medical-equipment-supplier-nepal",
     "https://www.bhagwatisergical.com/medical-equipment-rental-kathmandu",
-    "https://www.bhagwatisergical.com/surgical-instruments-supplier-kathmandu"
+    "https://www.bhagwatisergical.com/surgical-instruments-supplier-kathmandu",
+    "https://www.bhagwatisergical.com/hospital-furniture-supplier-nepal",
+    "https://www.bhagwatisergical.com/ventilator-rental-nepal",
+    "https://www.bhagwatisergical.com/oxygen-cylinder-price-in-nepal",
+    "https://www.bhagwatisergical.com/oxygen-concentrator-price-in-nepal",
+    "https://www.bhagwatisergical.com/product"
   ],
   "history": [
     {
@@ -36,6 +41,36 @@
       "name": "Premier Surgical Instruments Supplier in Kathmandu, Nepal",
       "file": "products/surgical-instruments-supplier-kathmandu.md",
       "url": "https://www.bhagwatisergical.com/surgical-instruments-supplier-kathmandu"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Leading Hospital Furniture Supplier in Nepal",
+      "file": "products/hospital-furniture-supplier-nepal.md",
+      "url": "https://www.bhagwatisergical.com/hospital-furniture-supplier-nepal"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Emergency Ventilator & BiPAP Rental in Nepal",
+      "file": "products/ventilator-rental-nepal.md",
+      "url": "https://www.bhagwatisergical.com/ventilator-rental-nepal"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Medical Oxygen Cylinder & Electric Concentrator in Nepal",
+      "file": "products/oxygen-cylinder-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/oxygen-cylinder-price-in-nepal"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Medical Oxygen Concentrators in Nepal (5L, 10L, Portable)",
+      "file": "products/oxygen-concentrator-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/oxygen-concentrator-price-in-nepal"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "नेपालको आधिकारिक मेडिकल सामग्री क्याटलग",
+      "file": "products/product.md",
+      "url": "https://www.bhagwatisergical.com/product"
     }
   ]
 }
