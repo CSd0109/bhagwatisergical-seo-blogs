@@ -9,7 +9,12 @@
     "https://www.bhagwatisergical.com/ventilator-rental-nepal",
     "https://www.bhagwatisergical.com/oxygen-cylinder-price-in-nepal",
     "https://www.bhagwatisergical.com/oxygen-concentrator-price-in-nepal",
-    "https://www.bhagwatisergical.com/product"
+    "https://www.bhagwatisergical.com/product",
+    "https://www.bhagwatisergical.com/product-rent",
+    "https://www.bhagwatisergical.com/categories",
+    "https://www.bhagwatisergical.com/brands",
+    "https://www.bhagwatisergical.com/offer-product",
+    "https://www.bhagwatisergical.com/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal"
   ],
   "history": [
     {
@@ -71,6 +76,36 @@
       "name": "नेपालको आधिकारिक मेडिकल सामग्री क्याटलग",
       "file": "products/product.md",
       "url": "https://www.bhagwatisergical.com/product"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "अक्सिजन कन्सन्ट्रेटर र आइसीयु अस्पताल बेड भाडामा",
+      "file": "products/product-rent.md",
+      "url": "https://www.bhagwatisergical.com/product-rent"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Bhagwati Medicare Pvt. Ltd. — Surgical & Medical Equipment Supplier in Nepal",
+      "file": "products/categories.md",
+      "url": "https://www.bhagwatisergical.com/categories"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Bhagwati Medicare Pvt. Ltd. — Surgical & Medical Equipment Supplier in Nepal",
+      "file": "products/brands.md",
+      "url": "https://www.bhagwatisergical.com/brands"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Bhagwati Medicare Pvt. Ltd. — Surgical & Medical Equipment Supplier in Nepal",
+      "file": "products/offer-product.md",
+      "url": "https://www.bhagwatisergical.com/offer-product"
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Longfian Scitech Jay 5bw Medical Oxygen Concentrator Price In Nepal",
+      "file": "products/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal"
     }
   ]
 }
