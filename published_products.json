@@ -14,7 +14,12 @@
     "https://www.bhagwatisergical.com/categories",
     "https://www.bhagwatisergical.com/brands",
     "https://www.bhagwatisergical.com/offer-product",
-    "https://www.bhagwatisergical.com/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal"
+    "https://www.bhagwatisergical.com/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal",
+    "https://www.bhagwatisergical.com/product/dynmed-oxygen-concentrator-price-in-nepal",
+    "https://www.bhagwatisergical.com/product/owgels-5l-oxygen-concentrator-price-in-nepal",
+    "https://www.bhagwatisergical.com/product/oxygen-concentrator-5l-price-in-nepal",
+    "https://www.bhagwatisergical.com/product/drive-devilbiss-oxygen-concentrator-price-in-nepal",
+    "https://www.bhagwatisergical.com/product/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal"
   ],
   "history": [
     {
@@ -106,6 +111,36 @@
       "name": "Longfian Scitech Jay 5bw Medical Oxygen Concentrator Price In Nepal",
       "file": "products/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal.md",
       "url": "https://www.bhagwatisergical.com/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Dynmed Oxygen Concentrator Price In Nepal",
+      "file": "products/dynmed-oxygen-concentrator-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/product/dynmed-oxygen-concentrator-price-in-nepal"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Owgels 5l Oxygen Concentrator Price In Nepal",
+      "file": "products/owgels-5l-oxygen-concentrator-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/product/owgels-5l-oxygen-concentrator-price-in-nepal"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Oxygen Concentrator 5l Price In Nepal",
+      "file": "products/oxygen-concentrator-5l-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/product/oxygen-concentrator-5l-price-in-nepal"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Drive Devilbiss Oxygen Concentrator Price In Nepal",
+      "file": "products/drive-devilbiss-oxygen-concentrator-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/product/drive-devilbiss-oxygen-concentrator-price-in-nepal"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "Longfian Oxygen Concentrator 5l Jay 5aw Price In Nepal",
+      "file": "products/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal.md",
+      "url": "https://www.bhagwatisergical.com/product/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal"
     }
   ]
 }
