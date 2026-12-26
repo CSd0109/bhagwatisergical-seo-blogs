@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 
 ---
 
-## Latest Product SEO Guides (20 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (25 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-26 | **Yuwell Oxygen Concentrators Price In Nepal** | NPR 58500 | [Read Guide](./products/yuwell-oxygen-concentrators-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/yuwell-oxygen-concentrators-price-in-nepal) |
+| 2026-12-26 | **Oxymed Oxygen Concentrator Price In Nepal** | NPR 58000 | [Read Guide](./products/oxymed-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/oxymed-oxygen-concentrator-price-in-nepal) |
+| 2026-12-26 | **Oxy Med 10 Liter Oxygen Concentrator Price In Nepal** | NPR 98000 | [Read Guide](./products/oxy-med-10-liter-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/oxy-med-10-liter-oxygen-concentrator-price-in-nepal) |
+| 2026-12-26 | **Longfian Oxygen Concentrator Price In Nepal** | NPR 72000 | [Read Guide](./products/longfian-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/longfian-oxygen-concentrator-price-in-nepal) |
+| 2026-12-26 | **Longfian Jay 1000p Portable Oxygen Concentrator Price In Nepal** | NPR 165000 | [Read Guide](./products/longfian-jay-1000p-portable-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/longfian-jay-1000p-portable-oxygen-concentrator-price-in-nepal) |
 | 2026-12-25 | **Oxygen Concentrator 5l Price In Nepal** | NPR 49000 | [Read Guide](./products/oxygen-concentrator-5l-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/oxygen-concentrator-5l-price-in-nepal) |
 | 2026-12-25 | **Owgels 5l Oxygen Concentrator Price In Nepal** | NPR 55000 | [Read Guide](./products/owgels-5l-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/owgels-5l-oxygen-concentrator-price-in-nepal) |
 | 2026-12-25 | **Longfian Oxygen Concentrator 5l Jay 5aw Price In Nepal** | NPR 65000 | [Read Guide](./products/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 | 2026-12-23 | **Nepal's Premier Medical Store in Kathmandu (Tripureshwor)** | rs 100 | [Read Guide](./products/medical-store-in-kathmandu.md) | [Order / View ↗](https://www.bhagwatisergical.com/medical-store-in-kathmandu) |
 | 2026-12-23 | **Nepal's Leading Online Medical Store in Kathmandu** | rs, | [Read Guide](./products/online-medical-store-kathmandu.md) | [Order / View ↗](https://www.bhagwatisergical.com/online-medical-store-kathmandu) |
 | 2026-12-23 | **Medical Oxygen Cylinder & Electric Concentrator in Nepal** | Rs. 11,500 | [Read Guide](./products/oxygen-cylinder-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/oxygen-cylinder-price-in-nepal) |
-| 2026-12-23 | **Medical Oxygen Concentrators in Nepal (5L, 10L, Portable)** | Rs. 45,000 | [Read Guide](./products/oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/oxygen-concentrator-price-in-nepal) |
-| 2026-12-23 | **Leading Hospital Furniture Supplier in Nepal** | Check live price on website | [Read Guide](./products/hospital-furniture-supplier-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/hospital-furniture-supplier-nepal) |
-| 2026-12-23 | **Emergency Ventilator & BiPAP Rental in Nepal** | Check live price on website | [Read Guide](./products/ventilator-rental-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/ventilator-rental-nepal) |
-| 2026-12-23 | **Authorized Medical Equipment Supplier in Nepal** | Check live price on website | [Read Guide](./products/medical-equipment-supplier-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/medical-equipment-supplier-nepal) |
-| 2026-12-23 | **24/7 Medical Equipment Rental in Kathmandu & Nepal** | rs, | [Read Guide](./products/medical-equipment-rental-kathmandu.md) | [Order / View ↗](https://www.bhagwatisergical.com/medical-equipment-rental-kathmandu) |
 
 ---
 
-## Pillar Buying Guides & Blogs (4 live in `blogs/`)
+## Pillar Buying Guides & Blogs (5 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-26 | **Medical Equipment Rental Kathmandu: Complete Guide, Benefits & Best Options in Nepal (2026)** | `medical equipment rental kathmandu` | [Read Guide](./blogs/medical-equipment-rental-kathmandu.md) |
 | 2026-12-25 | **Hospital Furniture Supplier Nepal: Complete Guide, Benefits & Best Options in Nepal (2026)** | `hospital furniture supplier nepal` | [Read Guide](./blogs/hospital-furniture-supplier-nepal.md) |
 | 2026-12-24 | **Wedge Pillow Nepal: Complete Guide, Benefits & Best Options in Nepal (2026)** | `wedge pillow nepal` | [Read Guide](./blogs/wedge-pillow-nepal.md) |
 | 2026-12-23 | **Bhagwati Medicare: Complete Guide, Benefits & Best Options in Nepal (2026)** | `bhagwati medicare` | [Read Guide](./blogs/bhagwati-medicare.md) |
