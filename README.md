@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 
 ---
 
-## Latest Product SEO Guides (30 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (35 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-28 | **Three Function Electric Hospital Bed Price In Nepal** | NPR 145000 | [Read Guide](./products/three-function-electric-hospital-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/three-function-electric-hospital-bed-price-in-nepal) |
+| 2026-12-28 | **Icu Electric 5 Function Hospital Bed Advanced Patient Care Solution Price In Nepal** | NPR 375000 | [Read Guide](./products/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-n.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal) |
+| 2026-12-28 | **Hospital Manual Bed 2 Function Price In Nepal** | NPR 1200 | [Read Guide](./products/hospital-manual-bed-2-function-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal) |
+| 2026-12-28 | **Hospital Bed 3 Function Manual Price In Nepal** | NPR 80000 | [Read Guide](./products/hospital-bed-3-function-manual-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal) |
+| 2026-12-28 | **5 Function Electric Patient Beds With Hdpp Price In Nepal** | NPR 118000 | [Read Guide](./products/5-function-electric-patient-beds-with-hdpp-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal) |
 | 2026-12-27 | **Ysk 5fw Oxygen Concentrator Price In Nepal** | NPR 55000 | [Read Guide](./products/ysk-5fw-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/ysk-5fw-oxygen-concentrator-price-in-nepal) |
 | 2026-12-27 | **Single Function Manual Hospital Bed Price In Nepal** | NPR 29500 | [Read Guide](./products/single-function-manual-hospital-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/single-function-manual-hospital-bed-price-in-nepal) |
 | 2026-12-27 | **Longfian Jay 10fw Price In Nepal** | NPR 65000 | [Read Guide](./products/longfian-jay-10fw-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/longfian-jay-10fw-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 | 2026-12-25 | **Longfian Oxygen Concentrator 5l Jay 5aw Price In Nepal** | NPR 65000 | [Read Guide](./products/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/longfian-oxygen-concentrator-5l-jay-5aw-price-in-nepal) |
 | 2026-12-25 | **Dynmed Oxygen Concentrator Price In Nepal** | NPR 48000 | [Read Guide](./products/dynmed-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/dynmed-oxygen-concentrator-price-in-nepal) |
 | 2026-12-25 | **Drive Devilbiss Oxygen Concentrator Price In Nepal** | NPR 90000 | [Read Guide](./products/drive-devilbiss-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/drive-devilbiss-oxygen-concentrator-price-in-nepal) |
-| 2026-12-24 | **अक्सिजन कन्सन्ट्रेटर र आइसीयु अस्पताल बेड भाडामा** | rs, | [Read Guide](./products/product-rent.md) | [Order / View ↗](https://www.bhagwatisergical.com/product-rent) |
-| 2026-12-24 | **Longfian Scitech Jay 5bw Medical Oxygen Concentrator Price In Nepal** | NPR 52000 | [Read Guide](./products/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatisergical.com/product/longfian-scitech-jay-5bw-medical-oxygen-concentrator-price-in-nepal) |
-| 2026-12-24 | **Bhagwati Medicare Pvt. Ltd. — Surgical & Medical Equipment Supplier in Nepal** | rs, | [Read Guide](./products/brands.md) | [Order / View ↗](https://www.bhagwatisergical.com/brands) |
-| 2026-12-24 | **Bhagwati Medicare Pvt. Ltd. — Surgical & Medical Equipment Supplier in Nepal** | rs, | [Read Guide](./products/categories.md) | [Order / View ↗](https://www.bhagwatisergical.com/categories) |
-| 2026-12-24 | **Bhagwati Medicare Pvt. Ltd. — Surgical & Medical Equipment Supplier in Nepal** | rs, | [Read Guide](./products/offer-product.md) | [Order / View ↗](https://www.bhagwatisergical.com/offer-product) |
 
 ---
 
-## Pillar Buying Guides & Blogs (6 live in `blogs/`)
+## Pillar Buying Guides & Blogs (7 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-28 | **Bhagwati Surgical: Complete 2026 Guide in Nepal** | `bhagwati surgical` | [Read Guide](./blogs/bhagwati-surgical.md) |
 | 2026-12-27 | **Wedge Pillow Price In Nepal (2026 Buying Guide, Features & Tips)** | `wedge pillow price in nepal` | [Read Guide](./blogs/wedge-pillow-price-in-nepal.md) |
 | 2026-12-26 | **Medical Equipment Rental Kathmandu: Complete Guide, Benefits & Best Options in Nepal (2026)** | `medical equipment rental kathmandu` | [Read Guide](./blogs/medical-equipment-rental-kathmandu.md) |
 | 2026-12-25 | **Hospital Furniture Supplier Nepal: Complete Guide, Benefits & Best Options in Nepal (2026)** | `hospital furniture supplier nepal` | [Read Guide](./blogs/hospital-furniture-supplier-nepal.md) |

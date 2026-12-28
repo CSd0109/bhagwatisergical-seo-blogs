@@ -29,7 +29,12 @@
     "https://www.bhagwatimedicare.com.np/product/ysk-5fw-oxygen-concentrator-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/adult-oxygen-mask-with-tubing-disposable-respiratory-support-mask-for-oxygen-therapy-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/longfian-jay-10fw-price-in-nepal",
-    "https://www.bhagwatimedicare.com.np/product/single-function-manual-hospital-bed-price-in-nepal"
+    "https://www.bhagwatimedicare.com.np/product/single-function-manual-hospital-bed-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/three-function-electric-hospital-bed-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal"
   ],
   "history": [
     {
@@ -211,6 +216,36 @@
       "name": "Single Function Manual Hospital Bed Price In Nepal",
       "file": "products/single-function-manual-hospital-bed-price-in-nepal.md",
       "url": "https://www.bhagwatimedicare.com.np/product/single-function-manual-hospital-bed-price-in-nepal"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Three Function Electric Hospital Bed Price In Nepal",
+      "file": "products/three-function-electric-hospital-bed-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/three-function-electric-hospital-bed-price-in-nepal"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Hospital Manual Bed 2 Function Price In Nepal",
+      "file": "products/hospital-manual-bed-2-function-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Icu Electric 5 Function Hospital Bed Advanced Patient Care Solution Price In Nepal",
+      "file": "products/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-n.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Hospital Bed 3 Function Manual Price In Nepal",
+      "file": "products/hospital-bed-3-function-manual-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal"
+    },
+    {
+      "date": "2026-12-28",
+      "name": "5 Function Electric Patient Beds With Hdpp Price In Nepal",
+      "file": "products/5-function-electric-patient-beds-with-hdpp-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal"
     }
   ]
 }
