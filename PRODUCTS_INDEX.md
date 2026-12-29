@@ -1,9 +1,14 @@
-# Bhagwati Surgical — Complete SEO Product Guides Index (35 Products)
+# Bhagwati Surgical — Complete SEO Product Guides Index (40 Products)
 
 Official Store: **[https://www.bhagwatisergical.com/](https://www.bhagwatisergical.com/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2026-12-29 | **Single Function Hospital Bed With Mattress Price In Nepal** | NPR 20000 | [Read Guide](./products/single-function-hospital-bed-with-mattress-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/single-function-hospital-bed-with-mattress-price-in-nepal) |
+| 2026-12-29 | **Medical Air Bed Mattress With Air Pump To Prevent Bed Sores Price In Nepal** | NPR 4800 | [Read Guide](./products/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal) |
+| 2026-12-29 | **Five Function Electric Bed Price In Nepal** | NPR 165000 | [Read Guide](./products/five-function-electric-bed-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/five-function-electric-bed-price-in-nepal) |
+| 2026-12-29 | **Examination Table Couch Bed Price In Nepal** | NPR 17500 | [Read Guide](./products/examination-table-couch-bed-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/examination-table-couch-bed-price-in-nepal) |
+| 2026-12-29 | **Accompanying Chair Bed Price In Nepal** | NPR 18000 | [Read Guide](./products/accompanying-chair-bed-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal) |
 | 2026-12-28 | **Three Function Electric Hospital Bed Price In Nepal** | NPR 145000 | [Read Guide](./products/three-function-electric-hospital-bed-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/three-function-electric-hospital-bed-price-in-nepal) |
 | 2026-12-28 | **Icu Electric 5 Function Hospital Bed Advanced Patient Care Solution Price In Nepal** | NPR 375000 | [Read Guide](./products/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-n.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal) |
 | 2026-12-28 | **Hospital Manual Bed 2 Function Price In Nepal** | NPR 1200 | [Read Guide](./products/hospital-manual-bed-2-function-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal) |

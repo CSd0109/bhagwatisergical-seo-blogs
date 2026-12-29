@@ -34,7 +34,12 @@
     "https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal",
-    "https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal"
+    "https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/five-function-electric-bed-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/examination-table-couch-bed-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/single-function-hospital-bed-with-mattress-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal"
   ],
   "history": [
     {
@@ -246,6 +251,36 @@
       "name": "5 Function Electric Patient Beds With Hdpp Price In Nepal",
       "file": "products/5-function-electric-patient-beds-with-hdpp-price-in-nepal.md",
       "url": "https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Five Function Electric Bed Price In Nepal",
+      "file": "products/five-function-electric-bed-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/five-function-electric-bed-price-in-nepal"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Examination Table Couch Bed Price In Nepal",
+      "file": "products/examination-table-couch-bed-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/examination-table-couch-bed-price-in-nepal"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Single Function Hospital Bed With Mattress Price In Nepal",
+      "file": "products/single-function-hospital-bed-with-mattress-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/single-function-hospital-bed-with-mattress-price-in-nepal"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Medical Air Bed Mattress With Air Pump To Prevent Bed Sores Price In Nepal",
+      "file": "products/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Accompanying Chair Bed Price In Nepal",
+      "file": "products/accompanying-chair-bed-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal"
     }
   ]
 }
