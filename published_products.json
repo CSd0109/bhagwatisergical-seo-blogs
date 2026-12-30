@@ -39,7 +39,12 @@
     "https://www.bhagwatimedicare.com.np/product/examination-table-couch-bed-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/single-function-hospital-bed-with-mattress-price-in-nepal",
     "https://www.bhagwatimedicare.com.np/product/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal",
-    "https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal"
+    "https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/cardiac-table-over-bed-table-food-table-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/tynor-bed-back-rest-back-rest-bed-chair-for-comfort-support-for-reading-relaxation-foldable-portable-universal-size-1-unit-grey-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/handheld-pulse-oximeter-nt1c-for-continuous-measure-blood-oxygen-for-newbornbabyadult-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/technocare-nt1c-handheld-pulse-oximeter-fingertip-blood-oxygen-saturation-spo2-pulse-rate-monitor-price-in-nepal",
+    "https://www.bhagwatimedicare.com.np/product/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal"
   ],
   "history": [
     {
@@ -281,6 +286,36 @@
       "name": "Accompanying Chair Bed Price In Nepal",
       "file": "products/accompanying-chair-bed-price-in-nepal.md",
       "url": "https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Cardiac Table Over Bed Table Food Table Price In Nepal",
+      "file": "products/cardiac-table-over-bed-table-food-table-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/cardiac-table-over-bed-table-food-table-price-in-nepal"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Tynor Bed Back Rest Back Rest Bed Chair For Comfort Support For Reading Relaxation Foldable Portable Universal Size 1 Unit Grey Price In Nepal",
+      "file": "products/tynor-bed-back-rest-back-rest-bed-chair-for-comfort-support-for-reading-relaxa.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/tynor-bed-back-rest-back-rest-bed-chair-for-comfort-support-for-reading-relaxation-foldable-portable-universal-size-1-unit-grey-price-in-nepal"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Handheld Pulse Oximeter Nt1c For Continuous Measure Blood Oxygen For Newbornbabyadult Price In Nepal",
+      "file": "products/handheld-pulse-oximeter-nt1c-for-continuous-measure-blood-oxygen-for-newbornba.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/handheld-pulse-oximeter-nt1c-for-continuous-measure-blood-oxygen-for-newbornbabyadult-price-in-nepal"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Technocare Nt1c Handheld Pulse Oximeter Fingertip Blood Oxygen Saturation Spo2 Pulse Rate Monitor Price In Nepal",
+      "file": "products/technocare-nt1c-handheld-pulse-oximeter-fingertip-blood-oxygen-saturation-spo2.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/technocare-nt1c-handheld-pulse-oximeter-fingertip-blood-oxygen-saturation-spo2-pulse-rate-monitor-price-in-nepal"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Pediatric Pulse Oximeter Child Finger Spo Pulse Monitor Price In Nepal",
+      "file": "products/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal.md",
+      "url": "https://www.bhagwatimedicare.com.np/product/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal"
     }
   ]
 }
