@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 
 ---
 
-## Latest Product SEO Guides (45 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (50 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2026-12-31 | **Pulsoximeter Professional Portable Finger Oximeter Hylogy Price In Nepal** | NPR 2000 | [Read Guide](./products/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal) |
+| 2026-12-31 | **Jumper Digital Spo2 Blood Oxygen Saturation Pulse Oximeter And Heart Rate Monitor Perfect For Home Care And Outdoor Activities Price In Nepal** | NPR 2500 | [Read Guide](./products/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-moni.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-monitor-perfect-for-home-care-and-outdoor-activities-price-in-nepal) |
+| 2026-12-31 | **Finger Pulse Oximeter Zm 700 01 Price In Nepal** | NPR 1200 | [Read Guide](./products/finger-pulse-oximeter-zm-700-01-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/finger-pulse-oximeter-zm-700-01-price-in-nepal) |
+| 2026-12-31 | **Customization Scrubz Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrubz-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrubz-price-in-nepal) |
+| 2026-12-31 | **Choicemmed C29 Pulse Oximeter Fingertip Pulse Oximeter Blood Oxygen Saturation Monitor Price In Nepal** | NPR 1650 | [Read Guide](./products/choicemmed-c29-pulse-oximeter-fingertip-pulse-oximeter-blood-oxygen-saturation.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/choicemmed-c29-pulse-oximeter-fingertip-pulse-oximeter-blood-oxygen-saturation-monitor-price-in-nepal) |
 | 2026-12-30 | **Tynor Bed Back Rest Back Rest Bed Chair For Comfort Support For Reading Relaxation Foldable Portable Universal Size 1 Unit Grey Price In Nepal** | NPR 3500 | [Read Guide](./products/tynor-bed-back-rest-back-rest-bed-chair-for-comfort-support-for-reading-relaxa.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/tynor-bed-back-rest-back-rest-bed-chair-for-comfort-support-for-reading-relaxation-foldable-portable-universal-size-1-unit-grey-price-in-nepal) |
 | 2026-12-30 | **Technocare Nt1c Handheld Pulse Oximeter Fingertip Blood Oxygen Saturation Spo2 Pulse Rate Monitor Price In Nepal** | NPR 10500 | [Read Guide](./products/technocare-nt1c-handheld-pulse-oximeter-fingertip-blood-oxygen-saturation-spo2.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/technocare-nt1c-handheld-pulse-oximeter-fingertip-blood-oxygen-saturation-spo2-pulse-rate-monitor-price-in-nepal) |
 | 2026-12-30 | **Pediatric Pulse Oximeter Child Finger Spo Pulse Monitor Price In Nepal** | NPR 2500 | [Read Guide](./products/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 | 2026-12-28 | **Hospital Manual Bed 2 Function Price In Nepal** | NPR 1200 | [Read Guide](./products/hospital-manual-bed-2-function-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal) |
 | 2026-12-28 | **Hospital Bed 3 Function Manual Price In Nepal** | NPR 80000 | [Read Guide](./products/hospital-bed-3-function-manual-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal) |
 | 2026-12-28 | **5 Function Electric Patient Beds With Hdpp Price In Nepal** | NPR 118000 | [Read Guide](./products/5-function-electric-patient-beds-with-hdpp-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal) |
-| 2026-12-27 | **Ysk 5fw Oxygen Concentrator Price In Nepal** | NPR 55000 | [Read Guide](./products/ysk-5fw-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/ysk-5fw-oxygen-concentrator-price-in-nepal) |
-| 2026-12-27 | **Single Function Manual Hospital Bed Price In Nepal** | NPR 29500 | [Read Guide](./products/single-function-manual-hospital-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/single-function-manual-hospital-bed-price-in-nepal) |
-| 2026-12-27 | **Longfian Jay 10fw Price In Nepal** | NPR 65000 | [Read Guide](./products/longfian-jay-10fw-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/longfian-jay-10fw-price-in-nepal) |
-| 2026-12-27 | **Dedakj 1 7 Liter Home Oxygen Concentrator Price In Nepal** | NPR 19500 | [Read Guide](./products/dedakj-1-7-liter-home-oxygen-concentrator-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/dedakj-1-7-liter-home-oxygen-concentrator-price-in-nepal) |
-| 2026-12-27 | **Adult Oxygen Mask With Tubing Disposable Respiratory Support Mask For Oxygen Therapy Price In Nepal** | NPR 150 | [Read Guide](./products/adult-oxygen-mask-with-tubing-disposable-respiratory-support-mask-for-oxygen-t.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/adult-oxygen-mask-with-tubing-disposable-respiratory-support-mask-for-oxygen-therapy-price-in-nepal) |
 
 ---
 
-## Pillar Buying Guides & Blogs (9 live in `blogs/`)
+## Pillar Buying Guides & Blogs (10 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2026-12-31 | **How To Sterilize Stainless Steel Surgical Instruments Properly: Complete 2026 Guide in Nepal** | `how to sterilize stainless steel surgical instruments properly` | [Read Guide](./blogs/how-to-sterilize-stainless-steel-surgical-instruments-properly.md) |
 | 2026-12-30 | **Wedge Pillow Benefits For Acid Reflux And Back Pain Nepal: Complete 2026 Guide in Nepal** | `wedge pillow benefits for acid reflux and back pain nepal` | [Read Guide](./blogs/wedge-pillow-benefits-for-acid-reflux-and-back-pain-nepal.md) |
 | 2026-12-29 | **Icu Bed Vs Semi Fowler Hospital Bed Comparison Nepal: Complete 2026 Guide in Nepal** | `icu bed vs semi fowler hospital bed comparison nepal` | [Read Guide](./blogs/icu-bed-vs-semi-fowler-hospital-bed-comparison-nepal.md) |
 | 2026-12-28 | **Bhagwati Surgical: Complete 2026 Guide in Nepal** | `bhagwati surgical` | [Read Guide](./blogs/bhagwati-surgical.md) |
