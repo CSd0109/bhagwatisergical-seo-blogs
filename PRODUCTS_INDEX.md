@@ -1,9 +1,14 @@
-# Bhagwati Surgical — Complete SEO Product Guides Index (50 Products)
+# Bhagwati Surgical — Complete SEO Product Guides Index (55 Products)
 
 Official Store: **[https://www.bhagwatisergical.com/](https://www.bhagwatisergical.com/)** · Auto-updated daily (+5 fresh products/day at 8:00 AM Nepal Time).
 
 | Date | Product Name | Price in Nepal | SEO Guide | Official Link |
 |---|---|---|---|---|
+| 2027-01-01 | **Customization Scrub1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub1-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub1-price-in-nepal) |
+| 2027-01-01 | **Customization Scrub Z Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-z-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-z-price-in-nepal) |
+| 2027-01-01 | **1customization Scrub Price In Nepal** | NPR 999 | [Read Guide](./products/1customization-scrub-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/1customization-scrub-price-in-nepal) |
+| 2027-01-01 | **0customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0customization-scrub-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/0customization-scrub-price-in-nepal) |
+| 2027-01-01 | **0 Customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0-customization-scrub-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/0-customization-scrub-price-in-nepal) |
 | 2026-12-31 | **Pulsoximeter Professional Portable Finger Oximeter Hylogy Price In Nepal** | NPR 2000 | [Read Guide](./products/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal) |
 | 2026-12-31 | **Jumper Digital Spo2 Blood Oxygen Saturation Pulse Oximeter And Heart Rate Monitor Perfect For Home Care And Outdoor Activities Price In Nepal** | NPR 2500 | [Read Guide](./products/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-moni.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-monitor-perfect-for-home-care-and-outdoor-activities-price-in-nepal) |
 | 2026-12-31 | **Finger Pulse Oximeter Zm 700 01 Price In Nepal** | NPR 1200 | [Read Guide](./products/finger-pulse-oximeter-zm-700-01-price-in-nepal.md) | [View Product ↗](https://www.bhagwatimedicare.com.np/product/finger-pulse-oximeter-zm-700-01-price-in-nepal) |

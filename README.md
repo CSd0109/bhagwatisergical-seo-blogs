@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 
 ---
 
-## Latest Product SEO Guides (50 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (55 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2027-01-01 | **Customization Scrub1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub1-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub1-price-in-nepal) |
+| 2027-01-01 | **Customization Scrub Z Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-z-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-z-price-in-nepal) |
+| 2027-01-01 | **1customization Scrub Price In Nepal** | NPR 999 | [Read Guide](./products/1customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/1customization-scrub-price-in-nepal) |
+| 2027-01-01 | **0customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/0customization-scrub-price-in-nepal) |
+| 2027-01-01 | **0 Customization Scrub Price In Nepal** | NPR 1200 | [Read Guide](./products/0-customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/0-customization-scrub-price-in-nepal) |
 | 2026-12-31 | **Pulsoximeter Professional Portable Finger Oximeter Hylogy Price In Nepal** | NPR 2000 | [Read Guide](./products/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/pulsoximeter-professional-portable-finger-oximeter-hylogy-price-in-nepal) |
 | 2026-12-31 | **Jumper Digital Spo2 Blood Oxygen Saturation Pulse Oximeter And Heart Rate Monitor Perfect For Home Care And Outdoor Activities Price In Nepal** | NPR 2500 | [Read Guide](./products/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-moni.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/jumper-digital-spo2-blood-oxygen-saturation-pulse-oximeter-and-heart-rate-monitor-perfect-for-home-care-and-outdoor-activities-price-in-nepal) |
 | 2026-12-31 | **Finger Pulse Oximeter Zm 700 01 Price In Nepal** | NPR 1200 | [Read Guide](./products/finger-pulse-oximeter-zm-700-01-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/finger-pulse-oximeter-zm-700-01-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 | 2026-12-29 | **Five Function Electric Bed Price In Nepal** | NPR 165000 | [Read Guide](./products/five-function-electric-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/five-function-electric-bed-price-in-nepal) |
 | 2026-12-29 | **Examination Table Couch Bed Price In Nepal** | NPR 17500 | [Read Guide](./products/examination-table-couch-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/examination-table-couch-bed-price-in-nepal) |
 | 2026-12-29 | **Accompanying Chair Bed Price In Nepal** | NPR 18000 | [Read Guide](./products/accompanying-chair-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal) |
-| 2026-12-28 | **Three Function Electric Hospital Bed Price In Nepal** | NPR 145000 | [Read Guide](./products/three-function-electric-hospital-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/three-function-electric-hospital-bed-price-in-nepal) |
-| 2026-12-28 | **Icu Electric 5 Function Hospital Bed Advanced Patient Care Solution Price In Nepal** | NPR 375000 | [Read Guide](./products/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-n.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/icu-electric-5-function-hospital-bed-advanced-patient-care-solution-price-in-nepal) |
-| 2026-12-28 | **Hospital Manual Bed 2 Function Price In Nepal** | NPR 1200 | [Read Guide](./products/hospital-manual-bed-2-function-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-manual-bed-2-function-price-in-nepal) |
-| 2026-12-28 | **Hospital Bed 3 Function Manual Price In Nepal** | NPR 80000 | [Read Guide](./products/hospital-bed-3-function-manual-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/hospital-bed-3-function-manual-price-in-nepal) |
-| 2026-12-28 | **5 Function Electric Patient Beds With Hdpp Price In Nepal** | NPR 118000 | [Read Guide](./products/5-function-electric-patient-beds-with-hdpp-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/5-function-electric-patient-beds-with-hdpp-price-in-nepal) |
 
 ---
 
-## Pillar Buying Guides & Blogs (10 live in `blogs/`)
+## Pillar Buying Guides & Blogs (11 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2027-01-01 | **Clinic Setup Equipment Checklist For New Doctors Kathmandu: Complete 2026 Guide in Nepal** | `clinic setup equipment checklist for new doctors kathmandu` | [Read Guide](./blogs/clinic-setup-equipment-checklist-for-new-doctors-kathmandu.md) |
 | 2026-12-31 | **How To Sterilize Stainless Steel Surgical Instruments Properly: Complete 2026 Guide in Nepal** | `how to sterilize stainless steel surgical instruments properly` | [Read Guide](./blogs/how-to-sterilize-stainless-steel-surgical-instruments-properly.md) |
 | 2026-12-30 | **Wedge Pillow Benefits For Acid Reflux And Back Pain Nepal: Complete 2026 Guide in Nepal** | `wedge pillow benefits for acid reflux and back pain nepal` | [Read Guide](./blogs/wedge-pillow-benefits-for-acid-reflux-and-back-pain-nepal.md) |
 | 2026-12-29 | **Icu Bed Vs Semi Fowler Hospital Bed Comparison Nepal: Complete 2026 Guide in Nepal** | `icu bed vs semi fowler hospital bed comparison nepal` | [Read Guide](./blogs/icu-bed-vs-semi-fowler-hospital-bed-comparison-nepal.md) |
