@@ -6,10 +6,15 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 
 ---
 
-## Latest Product SEO Guides (55 live — [View Full Index](./PRODUCTS_INDEX.md))
+## Latest Product SEO Guides (60 live — [View Full Index](./PRODUCTS_INDEX.md))
 
 | Date | Product | Price in Nepal | Guide | Official Page |
 |---|---|---|---|---|
+| 2027-01-02 | **Gcg Adult Diapers Unisex High Absorbency Leak Proof Disposable Incontinence Diapers For Men Women Sizemlxlxxl Price In Nepal** | NPR 1200 | [Read Guide](./products/gcg-adult-diapers-unisex-high-absorbency-leak-proof-disposable-incontinence-di.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/gcg-adult-diapers-unisex-high-absorbency-leak-proof-disposable-incontinence-diapers-for-men-women-sizemlxlxxl-price-in-nepal) |
+| 2027-01-02 | **Customization Scrubx Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrubx-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrubx-price-in-nepal) |
+| 2027-01-02 | **Customization Scrub0 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub0-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub0-price-in-nepal) |
+| 2027-01-02 | **Customization Scrub 1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-1-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-1-price-in-nepal) |
+| 2027-01-02 | **Customization Scrub 0 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-0-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-0-price-in-nepal) |
 | 2027-01-01 | **Customization Scrub1 Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub1-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub1-price-in-nepal) |
 | 2027-01-01 | **Customization Scrub Z Price In Nepal** | NPR 1200 | [Read Guide](./products/customization-scrub-z-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/customization-scrub-z-price-in-nepal) |
 | 2027-01-01 | **1customization Scrub Price In Nepal** | NPR 999 | [Read Guide](./products/1customization-scrub-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/1customization-scrub-price-in-nepal) |
@@ -25,18 +30,14 @@ Automated daily SEO content & product guide repository for **Bhagwati Surgical**
 | 2026-12-30 | **Pediatric Pulse Oximeter Child Finger Spo Pulse Monitor Price In Nepal** | NPR 2500 | [Read Guide](./products/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/pediatric-pulse-oximeter-child-finger-spo-pulse-monitor-price-in-nepal) |
 | 2026-12-30 | **Handheld Pulse Oximeter Nt1c For Continuous Measure Blood Oxygen For Newbornbabyadult Price In Nepal** | NPR 12000 | [Read Guide](./products/handheld-pulse-oximeter-nt1c-for-continuous-measure-blood-oxygen-for-newbornba.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/handheld-pulse-oximeter-nt1c-for-continuous-measure-blood-oxygen-for-newbornbabyadult-price-in-nepal) |
 | 2026-12-30 | **Cardiac Table Over Bed Table Food Table Price In Nepal** | NPR 5999 | [Read Guide](./products/cardiac-table-over-bed-table-food-table-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/cardiac-table-over-bed-table-food-table-price-in-nepal) |
-| 2026-12-29 | **Single Function Hospital Bed With Mattress Price In Nepal** | NPR 20000 | [Read Guide](./products/single-function-hospital-bed-with-mattress-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/single-function-hospital-bed-with-mattress-price-in-nepal) |
-| 2026-12-29 | **Medical Air Bed Mattress With Air Pump To Prevent Bed Sores Price In Nepal** | NPR 4800 | [Read Guide](./products/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/medical-air-bed-mattress-with-air-pump-to-prevent-bed-sores-price-in-nepal) |
-| 2026-12-29 | **Five Function Electric Bed Price In Nepal** | NPR 165000 | [Read Guide](./products/five-function-electric-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/five-function-electric-bed-price-in-nepal) |
-| 2026-12-29 | **Examination Table Couch Bed Price In Nepal** | NPR 17500 | [Read Guide](./products/examination-table-couch-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/examination-table-couch-bed-price-in-nepal) |
-| 2026-12-29 | **Accompanying Chair Bed Price In Nepal** | NPR 18000 | [Read Guide](./products/accompanying-chair-bed-price-in-nepal.md) | [Order / View ↗](https://www.bhagwatimedicare.com.np/product/accompanying-chair-bed-price-in-nepal) |
 
 ---
 
-## Pillar Buying Guides & Blogs (11 live in `blogs/`)
+## Pillar Buying Guides & Blogs (12 live in `blogs/`)
 
 | Date | Guide Title | Primary Keyword | Read |
 |---|---|---|---|
+| 2027-01-02 | **Short Term Medical Equipment Rental Vs Buying Kathmandu: Complete 2026 Guide in Nepal** | `short term medical equipment rental vs buying kathmandu` | [Read Guide](./blogs/short-term-medical-equipment-rental-vs-buying-kathmandu.md) |
 | 2027-01-01 | **Clinic Setup Equipment Checklist For New Doctors Kathmandu: Complete 2026 Guide in Nepal** | `clinic setup equipment checklist for new doctors kathmandu` | [Read Guide](./blogs/clinic-setup-equipment-checklist-for-new-doctors-kathmandu.md) |
 | 2026-12-31 | **How To Sterilize Stainless Steel Surgical Instruments Properly: Complete 2026 Guide in Nepal** | `how to sterilize stainless steel surgical instruments properly` | [Read Guide](./blogs/how-to-sterilize-stainless-steel-surgical-instruments-properly.md) |
 | 2026-12-30 | **Wedge Pillow Benefits For Acid Reflux And Back Pain Nepal: Complete 2026 Guide in Nepal** | `wedge pillow benefits for acid reflux and back pain nepal` | [Read Guide](./blogs/wedge-pillow-benefits-for-acid-reflux-and-back-pain-nepal.md) |
